@@ -1,0 +1,12 @@
+{
+  "name": "po-skill",
+  "owner": { "name": "abhayIngka" },
+  "plugins": [
+    {
+      "name": "product-owner",
+      "description": "Product Owner skill and agent for PRDs, epics, user stories, sprint planning, release preparation and post-release reviews.",
+      "version": "1.0.0",
+      "source": "."
+    }
+  ]
+}
